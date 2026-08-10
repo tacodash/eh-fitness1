@@ -1,0 +1,1064 @@
+/* ==========================================
+   CONFIGURACIÓN GENERAL
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #080808;
+    color: white;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* ==========================================
+   HEADER
+========================================== */
+
+header {
+    width: 100%;
+    height: 75px;
+
+    background-color: #080808;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 7%;
+
+    border-bottom: 1px solid #222;
+
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    color: #e10600;
+
+    font-size: 25px;
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+
+    text-shadow:
+        0 0 5px #e10600,
+        0 0 15px rgba(225, 6, 0, 0.6);
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    text-transform: uppercase;
+
+    transition: 0.2s;
+}
+
+nav a:hover {
+    color: #e10600;
+
+    text-shadow:
+        0 0 8px #e10600,
+        0 0 15px rgba(225, 6, 0, 0.7);
+}
+
+
+/* ==========================================
+   INICIO
+   IMAGEN DE FONDO
+========================================== */
+
+.inicio {
+    min-height: 90vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 60px 20px;
+
+    position: relative;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.60),
+            rgba(0, 0, 0, 0.80)
+        ),
+        url("./imagenes/gimnasio.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+}
+
+.contenido-inicio {
+    max-width: 900px;
+
+    position: relative;
+
+    z-index: 2;
+}
+
+
+/* ==========================================
+   TEXTO PEQUEÑO
+========================================== */
+
+.pequeno {
+    color: #e10600;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 15px;
+}
+
+.contenido-inicio .pequeno {
+    color: #ff1a14;
+
+    text-shadow:
+        0 0 5px #e10600,
+        0 0 12px #e10600,
+        0 0 25px rgba(225, 6, 0, 0.8);
+}
+
+
+/* ==========================================
+   TÍTULO PRINCIPAL
+========================================== */
+
+.contenido-inicio h1 {
+    font-size: 75px;
+
+    color: white;
+
+    letter-spacing: 8px;
+
+    margin-bottom: 12px;
+
+    text-shadow:
+        0 0 5px #ffffff,
+        0 0 10px #e10600,
+        0 0 20px #e10600,
+        0 0 40px #e10600,
+        0 0 70px rgba(225, 6, 0, 0.8);
+}
+
+
+/* ==========================================
+   SUBTÍTULO
+========================================== */
+
+.contenido-inicio h2 {
+    font-size: 30px;
+
+    color: #ffffff;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 20px;
+
+    text-shadow:
+        0 0 5px #ffffff,
+        0 0 12px #e10600,
+        0 0 25px #e10600;
+}
+
+
+/* ==========================================
+   FRASE DEL INICIO
+========================================== */
+
+.contenido-inicio > p:not(.pequeno) {
+    color: #eeeeee;
+
+    font-size: 18px;
+
+    margin-bottom: 35px;
+
+    text-shadow:
+        0 0 5px rgba(225, 6, 0, 0.7);
+}
+
+
+/* ==========================================
+   BOTONES
+========================================== */
+
+.boton {
+    display: inline-block;
+
+    background-color: #e10600;
+
+    color: white;
+
+    padding: 14px 28px;
+
+    border-radius: 4px;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+
+    transition: 0.25s;
+
+    box-shadow:
+        0 0 8px #e10600,
+        0 0 18px rgba(225, 6, 0, 0.7);
+}
+
+.boton:hover {
+    background-color: #b80500;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 0 12px #e10600,
+        0 0 30px #e10600,
+        0 0 50px rgba(225, 6, 0, 0.6);
+}
+
+
+/* ==========================================
+   PLANES
+========================================== */
+
+.planes {
+    padding: 90px 7%;
+
+    text-align: center;
+
+    background-color: #0d0d0d;
+}
+
+.planes > h2 {
+    font-size: 35px;
+
+    margin-bottom: 45px;
+
+    letter-spacing: 2px;
+}
+
+.contenedor-planes {
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.plan {
+    background-color: #151515;
+
+    border: 1px solid #292929;
+
+    padding: 25px;
+
+    position: relative;
+
+    border-radius: 5px;
+
+    transition: 0.25s;
+}
+
+.plan:hover {
+    transform: translateY(-5px);
+
+    border-color: #e10600;
+
+    box-shadow:
+        0 10px 30px
+        rgba(225, 6, 0, 0.18);
+}
+
+.plan.destacado {
+    border:
+        2px solid #e10600;
+
+    box-shadow:
+        0 0 15px
+        rgba(225, 6, 0, 0.15);
+}
+
+.plan span {
+    position: absolute;
+
+    top: -14px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    background-color: #e10600;
+
+    color: white;
+
+    padding: 7px 15px;
+
+    border-radius: 20px;
+
+    font-size: 11px;
+
+    font-weight: bold;
+
+    white-space: nowrap;
+
+    box-shadow:
+        0 0 10px
+        rgba(225, 6, 0, 0.6);
+}
+
+
+/* ==========================================
+   IMÁGENES DE LOS PLANES
+========================================== */
+
+.imagen-plan {
+    width: 100%;
+
+    height: 190px;
+
+    object-fit: cover;
+
+    display: block;
+
+    margin-bottom: 25px;
+
+    border-radius: 3px;
+}
+
+.plan h3 {
+    font-size: 22px;
+
+    margin-bottom: 10px;
+}
+
+.plan h4 {
+    color: #e10600;
+
+    font-size: 30px;
+
+    margin-bottom: 15px;
+
+    text-shadow:
+        0 0 8px
+        rgba(225, 6, 0, 0.5);
+}
+
+.plan p {
+    color: #bbb;
+
+    line-height: 1.6;
+
+    margin-bottom: 25px;
+}
+
+.boton-plan {
+    display: inline-block;
+
+    background-color: #e10600;
+
+    color: white;
+
+    padding: 12px 22px;
+
+    border-radius: 4px;
+
+    font-weight: bold;
+
+    font-size: 13px;
+
+    transition: 0.2s;
+
+    box-shadow:
+        0 0 8px
+        rgba(225, 6, 0, 0.5);
+}
+
+.boton-plan:hover {
+    background-color: #b80500;
+
+    box-shadow:
+        0 0 15px
+        rgba(225, 6, 0, 0.8);
+}
+
+
+/* ==========================================
+   NOSOTROS
+========================================== */
+
+.nosotros {
+    padding: 90px 15%;
+
+    text-align: center;
+
+    background-color: #080808;
+}
+
+.nosotros h2,
+.contacto h2 {
+    font-size: 35px;
+
+    margin-bottom: 25px;
+
+    text-shadow:
+        0 0 8px
+        rgba(225, 6, 0, 0.5);
+}
+
+.nosotros > p:last-child {
+    max-width: 700px;
+
+    margin: auto;
+
+    color: #bbb;
+
+    line-height: 1.8;
+
+    font-size: 17px;
+}
+
+
+/* ==========================================
+   CONTACTO
+========================================== */
+
+.contacto {
+    padding: 90px 20px;
+
+    text-align: center;
+
+    background-color: #111;
+}
+
+.contacto h2 {
+    color: white;
+}
+
+.contacto p:not(.pequeno) {
+    color: #ccc;
+
+    margin-bottom: 15px;
+}
+
+.contacto .boton {
+    margin-top: 20px;
+}
+
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer {
+    background-color: #050505;
+
+    border-top: 1px solid #222;
+
+    padding: 25px;
+
+    text-align: center;
+
+    color: #777;
+
+    font-size: 13px;
+}
+
+
+/* ==================================================
+   ==================================================
+              ADMINISTRADOR
+   ==================================================
+================================================== */
+
+
+/* ==========================================
+   LOGIN
+========================================== */
+
+#login {
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background-color: #080808;
+}
+
+.login-contenedor {
+    width: 90%;
+
+    max-width: 420px;
+
+    background-color: #111;
+
+    border:
+        2px solid #e10600;
+
+    padding: 40px 30px;
+
+    text-align: center;
+
+    box-shadow:
+        0 0 25px
+        rgba(225, 6, 0, 0.25);
+}
+
+.login-contenedor h1 {
+    font-size: 40px;
+
+    color: #e10600;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 8px;
+
+    text-shadow:
+        0 0 10px
+        rgba(225, 6, 0, 0.6);
+}
+
+.login-contenedor h2 {
+    font-size: 17px;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 30px;
+}
+
+
+/* ==========================================
+   FORMULARIOS ADMIN
+========================================== */
+
+label {
+    display: block;
+
+    text-align: left;
+
+    margin-top: 15px;
+
+    margin-bottom: 7px;
+
+    font-weight: bold;
+
+    color: #ddd;
+}
+
+input,
+select {
+    width: 100%;
+
+    padding: 13px;
+
+    background-color: #1c1c1c;
+
+    border:
+        1px solid #555;
+
+    color: white;
+
+    border-radius: 4px;
+
+    outline: none;
+
+    font-size: 15px;
+}
+
+input:focus,
+select:focus {
+    border-color: #e10600;
+
+    box-shadow:
+        0 0 6px
+        rgba(225, 6, 0, 0.35);
+}
+
+select option {
+    background-color: #1c1c1c;
+
+    color: white;
+}
+
+
+/* ==========================================
+   BOTONES ADMIN
+========================================== */
+
+button {
+    border: none;
+
+    background-color: #e10600;
+
+    color: white;
+
+    padding: 13px 20px;
+
+    margin-top: 20px;
+
+    border-radius: 4px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #b80500;
+
+    transform: translateY(-1px);
+}
+
+
+/* ==========================================
+   MENÚ ADMIN
+========================================== */
+
+#panelAdmin {
+    min-height: 100vh;
+
+    background-color: #080808;
+}
+
+#menuAdmin {
+    min-height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    padding: 50px 20px;
+}
+
+.admin-header {
+    text-align: center;
+
+    margin-bottom: 40px;
+}
+
+.admin-header h1 {
+    color: #e10600;
+
+    font-size: 42px;
+
+    letter-spacing: 4px;
+
+    text-shadow:
+        0 0 10px
+        rgba(225, 6, 0, 0.5);
+}
+
+.admin-header p {
+    color: #aaa;
+
+    margin-top: 8px;
+
+    letter-spacing: 2px;
+}
+
+.menu-botones {
+    width: 100%;
+
+    max-width: 650px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 18px;
+}
+
+.menu-botones button {
+    min-height: 100px;
+
+    margin: 0;
+
+    background-color: #151515;
+
+    border:
+        1px solid #333;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 10px;
+
+    font-size: 15px;
+}
+
+.menu-botones button:hover {
+    background-color: #1e1e1e;
+
+    border-color: #e10600;
+
+    box-shadow:
+        0 0 15px
+        rgba(225, 6, 0, 0.25);
+}
+
+.menu-botones button span {
+    font-size: 13px;
+
+    letter-spacing: 1px;
+}
+
+
+/* ==========================================
+   SECCIONES ADMIN
+========================================== */
+
+#seccionClientes,
+#seccionPago,
+#seccionHistorial,
+#seccionResumen,
+#seccionConfiguracion {
+    min-height: 100vh;
+
+    background-color: #080808;
+}
+
+.seccion-contenido {
+    width: 90%;
+
+    max-width: 900px;
+
+    margin: auto;
+
+    padding: 50px 0;
+}
+
+.seccion-contenido h2 {
+    color: #e10600;
+
+    font-size: 32px;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 30px;
+
+    border-bottom:
+        2px solid #e10600;
+
+    padding-bottom: 12px;
+}
+
+.seccion-contenido > p {
+    color: #aaa;
+
+    margin-bottom: 20px;
+}
+
+
+/* ==========================================
+   TARJETAS ADMIN
+========================================== */
+
+.tarjeta {
+    background-color: #111;
+
+    border:
+        1px solid #292929;
+
+    padding: 30px;
+
+    margin-bottom: 25px;
+
+    border-radius: 5px;
+}
+
+.tarjeta h3 {
+    color: white;
+
+    margin-bottom: 20px;
+
+    font-size: 20px;
+}
+
+
+/* ==========================================
+   RESULTADO CLIENTE
+========================================== */
+
+.cliente-resultado {
+    background-color: #171717;
+
+    border-left:
+        4px solid #e10600;
+
+    padding: 25px;
+
+    margin-top: 20px;
+}
+
+.cliente-resultado h3 {
+    color: #e10600;
+
+    font-size: 25px;
+
+    margin-bottom: 20px;
+}
+
+.cliente-resultado p {
+    margin-bottom: 12px;
+
+    color: #ddd;
+}
+
+.estado-activa {
+    color: #20d46b;
+
+    font-weight: bold;
+}
+
+.estado-vencida {
+    color: #e10600;
+
+    font-weight: bold;
+}
+
+
+/* ==========================================
+   HISTORIAL
+========================================== */
+
+.historial {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(260px, 1fr));
+
+    gap: 20px;
+}
+
+.pago {
+    background-color: #111;
+
+    border:
+        1px solid #292929;
+
+    border-left:
+        4px solid #e10600;
+
+    padding: 22px;
+
+    border-radius: 4px;
+}
+
+.pago p {
+    margin-bottom: 10px;
+
+    color: #ccc;
+}
+
+.pago strong {
+    color: white;
+
+    font-size: 18px;
+}
+
+
+/* ==========================================
+   RESUMEN
+========================================== */
+
+.resumen {
+    display: flex;
+
+    justify-content: center;
+}
+
+.resumen-caja {
+    width: 100%;
+
+    max-width: 500px;
+
+    background-color: #111;
+
+    border:
+        1px solid #333;
+
+    border-top:
+        4px solid #e10600;
+
+    padding: 35px;
+
+    text-align: center;
+}
+
+.resumen-caja p {
+    color: #aaa;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 10px;
+}
+
+.resumen-caja h3 {
+    color: #e10600;
+
+    font-size: 35px;
+
+    margin-bottom: 30px;
+
+    text-shadow:
+        0 0 10px
+        rgba(225, 6, 0, 0.5);
+}
+
+
+/* ==========================================
+   BOTONES ESPECIALES
+========================================== */
+
+.btn-volver {
+    background-color: transparent;
+
+    border:
+        1px solid #e10600;
+}
+
+.btn-volver:hover {
+    background-color: #e10600;
+}
+
+.btn-editar {
+    background-color: #333;
+}
+
+.btn-editar:hover {
+    background-color: #555;
+}
+
+.btn-eliminar-pago {
+    background-color: #222;
+
+    border:
+        1px solid #e10600;
+}
+
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 750px) {
+
+    header {
+        height: auto;
+
+        padding: 20px;
+
+        flex-direction: column;
+
+        gap: 20px;
+    }
+
+    nav {
+        gap: 15px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+    .contenido-inicio h1 {
+        font-size: 45px;
+
+        letter-spacing: 5px;
+    }
+
+    .contenido-inicio h2 {
+        font-size: 21px;
+
+        letter-spacing: 2px;
+    }
+
+    .contenedor-planes {
+        grid-template-columns: 1fr;
+    }
+
+    .nosotros {
+        padding: 70px 8%;
+    }
+
+    .menu-botones {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 450px) {
+
+    .logo {
+        font-size: 21px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .contenido-inicio h1 {
+        font-size: 36px;
+
+        letter-spacing: 3px;
+    }
+
+    .planes > h2,
+    .nosotros h2,
+    .contacto h2 {
+        font-size: 28px;
+    }
+
+}

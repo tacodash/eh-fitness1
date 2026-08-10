@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>EH Fitness | Administrador</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- ==========================================
+     LOGIN DEL ADMINISTRADOR
+========================================== -->
+
+<section id="login">
+
+    <div class="login-contenedor">
+
+        <h1>
+            EH FITNESS
+        </h1>
+
+        <h2>
+            ADMINISTRADOR
+        </h2>
+
+
+        <form id="loginForm">
+
+            <label for="usuario">
+                Usuario
+            </label>
+
+            <input
+                type="text"
+                id="usuario"
+                placeholder="Ingrese su usuario"
+                required
+            >
+
+
+            <label for="password">
+                Contraseña
+            </label>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Ingrese su contraseña"
+                required
+            >
+
+
+            <button type="submit">
+                INGRESAR
+            </button>
+
+
+            <p id="mensajeLogin"></p>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     PANEL DEL ADMINISTRADOR
+========================================== -->
+
+<section
+    id="panelAdmin"
+    style="display: none;"
+>
+
+
+    <!-- ======================================
+         MENÚ PRINCIPAL
+    ======================================= -->
+
+    <div id="menuAdmin">
+
+        <div class="admin-header">
+
+            <h1>
+                EH FITNESS
+            </h1>
+
+            <p>
+                PANEL DE ADMINISTRACIÓN
+            </p>
+
+        </div>
+
+
+        <div class="menu-botones">
+
+
+            <button id="btnClientes">
+
+                👥
+
+                <span>
+                    CLIENTES
+                </span>
+
+            </button>
+
+
+            <button id="btnPago">
+
+                💳
+
+                <span>
+                    REGISTRAR PAGO
+                </span>
+
+            </button>
+
+
+            <button id="btnHistorial">
+
+                📋
+
+                <span>
+                    HISTORIAL DE PAGOS
+                </span>
+
+            </button>
+
+
+            <button id="btnResumen">
+
+                📊
+
+                <span>
+                    RESUMEN MENSUAL
+                </span>
+
+            </button>
+
+
+            <button id="btnConfiguracion">
+
+                ⚙️
+
+                <span>
+                    CONFIGURACIÓN
+                </span>
+
+            </button>
+
+
+            <button id="cerrarSesion">
+
+                🚪
+
+                <span>
+                    CERRAR SESIÓN
+                </span>
+
+            </button>
+
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ======================================
+         SECCIÓN CLIENTES
+    ======================================= -->
+
+    <section
+        id="seccionClientes"
+        style="display: none;"
+    >
+
+        <div class="seccion-contenido">
+
+            <h2>
+                CLIENTES
+            </h2>
+
+
+            <!-- REGISTRAR CLIENTE -->
+
+            <div class="tarjeta">
+
+                <h3>
+                    REGISTRAR NUEVO CLIENTE
+                </h3>
+
+
+                <form id="formCliente">
+
+                    <label for="nombreCliente">
+                        Nombre completo
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nombreCliente"
+                        placeholder="Nombre del cliente"
+                        required
+                    >
+
+
+                    <label for="telefonoCliente">
+                        Número de teléfono
+                    </label>
+
+                    <input
+                        type="text"
+                        id="telefonoCliente"
+                        placeholder="Ej. 96498923"
+                        required
+                    >
+
+
+                    <button type="submit">
+                        REGISTRAR CLIENTE
+                    </button>
+
+
+                    <p id="mensajeCliente"></p>
+
+                </form>
+
+            </div>
+
+
+
+            <!-- BUSCAR CLIENTE -->
+
+            <div class="tarjeta">
+
+                <h3>
+                    CONSULTAR CLIENTE
+                </h3>
+
+
+                <label for="buscarTelefono">
+                    Número de teléfono
+                </label>
+
+                <input
+                    type="text"
+                    id="buscarTelefono"
+                    placeholder="Ingrese el teléfono"
+                >
+
+
+                <button id="buscarCliente">
+
+                    🔎 BUSCAR CLIENTE
+
+                </button>
+
+
+                <div
+                    id="resultadoCliente"
+                    class="resultado"
+                >
+
+                    <p>
+                        Busca un cliente para
+                        consultar su información.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <button
+                class="btn-volver"
+                onclick="volverMenu()"
+            >
+
+                ← VOLVER AL MENÚ
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ======================================
+         SECCIÓN REGISTRAR PAGO
+    ======================================= -->
+
+    <section
+        id="seccionPago"
+        style="display: none;"
+    >
+
+        <div class="seccion-contenido">
+
+            <h2>
+                REGISTRAR PAGO
+            </h2>
+
+
+            <div class="tarjeta">
+
+                <form id="formPago">
+
+
+                    <label for="telefonoPago">
+                        Número de teléfono del cliente
+                    </label>
+
+                    <input
+                        type="text"
+                        id="telefonoPago"
+                        placeholder="Ej. 96498923"
+                        required
+                    >
+
+
+                  <label for="planPago">
+    Tipo de membresía
+</label>
+
+<select
+    id="planPago"
+    required
+>
+
+    <option value="">
+        Seleccione un plan
+    </option>
+
+    <option value="semanal">
+        SEMANAL - L. 150
+    </option>
+
+    <option value="mensual">
+        MENSUAL - L. 500
+    </option>
+
+    <option value="trimestral">
+        TRIMESTRAL - L. 1,350
+    </option>
+
+</select>
+
+
+<label for="montoPago">
+    Monto pagado
+</label>
+
+<input
+    type="number"
+    id="montoPago"
+    placeholder="Monto"
+    min="0"
+    step="0.01"
+    readonly
+    required
+>
+
+
+                    <label for="fechaPago">
+                        Fecha del pago
+                    </label>
+
+                    <input
+                        type="date"
+                        id="fechaPago"
+                        required
+                    >
+
+
+                   <label for="fechaVencimiento">
+                     Fecha de vencimiento
+                  </label>
+
+                  <input
+                  type="date"
+    id="fechaVencimiento"
+    readonly
+    required
+>
+
+
+                    <button type="submit">
+
+                        💰 REGISTRAR PAGO
+
+                    </button>
+
+
+                    <p id="mensajePago"></p>
+
+                </form>
+
+            </div>
+
+
+            <button
+                class="btn-volver"
+                onclick="volverMenu()"
+            >
+
+                ← VOLVER AL MENÚ
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ======================================
+         SECCIÓN HISTORIAL
+    ======================================= -->
+
+    <section
+        id="seccionHistorial"
+        style="display: none;"
+    >
+
+        <div class="seccion-contenido">
+
+            <h2>
+                HISTORIAL DE PAGOS
+            </h2>
+
+
+            <div
+                id="historialPagos"
+                class="historial"
+            >
+
+                <p>
+                    Todavía no hay pagos registrados.
+                </p>
+
+            </div>
+
+
+            <button
+                class="btn-volver"
+                onclick="volverMenu()"
+            >
+
+                ← VOLVER AL MENÚ
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ======================================
+         SECCIÓN RESUMEN MENSUAL
+    ======================================= -->
+
+    <section
+        id="seccionResumen"
+        style="display: none;"
+    >
+
+        <div class="seccion-contenido">
+
+            <h2>
+                RESUMEN MENSUAL
+            </h2>
+
+
+            <div
+                id="resumenMensual"
+                class="resumen"
+            >
+
+                <div class="resumen-caja">
+
+                    <p>
+                        PAGOS DEL MES
+                    </p>
+
+                    <h3>
+                        0
+                    </h3>
+
+
+                    <p>
+                        TOTAL RECAUDADO
+                    </p>
+
+                    <h3>
+                        L. 0.00
+                    </h3>
+
+                </div>
+
+            </div>
+
+
+            <button
+                class="btn-volver"
+                onclick="volverMenu()"
+            >
+
+                ← VOLVER AL MENÚ
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ======================================
+         CONFIGURACIÓN DEL ADMINISTRADOR
+    ======================================= -->
+
+    <section
+        id="seccionConfiguracion"
+        style="display: none;"
+    >
+
+        <div class="seccion-contenido">
+
+            <h2>
+                CONFIGURACIÓN
+            </h2>
+
+            <p>
+                Cambiar usuario y contraseña
+                del administrador.
+            </p>
+
+
+            <div class="tarjeta">
+
+                <form id="formConfiguracion">
+
+
+                    <label for="nuevoUsuario">
+                        Nuevo usuario
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nuevoUsuario"
+                        placeholder="Ingrese el nuevo usuario"
+                        required
+                    >
+
+
+                    <label for="nuevaPassword">
+                        Nueva contraseña
+                    </label>
+
+                    <input
+                        type="password"
+                        id="nuevaPassword"
+                        placeholder="Ingrese la nueva contraseña"
+                        required
+                    >
+
+
+                    <label for="confirmarPassword">
+                        Confirmar contraseña
+                    </label>
+
+                    <input
+                        type="password"
+                        id="confirmarPassword"
+                        placeholder="Repita la nueva contraseña"
+                        required
+                    >
+
+
+                    <button type="submit">
+
+                        🔐 GUARDAR CAMBIOS
+
+                    </button>
+
+
+                    <p
+                        id="mensajeConfiguracion"
+                    ></p>
+
+
+                </form>
+
+            </div>
+
+
+            <button
+                class="btn-volver"
+                onclick="volverMenu()"
+            >
+
+                ← VOLVER AL MENÚ
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+</section>
+
+
+
+<!-- ==========================================
+     JAVASCRIPT
+========================================== -->
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
